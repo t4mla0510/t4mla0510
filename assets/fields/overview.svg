@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="742" height="27" viewBox="0 0 742 27"><title>PyTorch, LLM, AI Agents, Knowledge Graph, RAG, NLP, Web Development</title>
+<svg x="0" y="0" xmlns="http://www.w3.org/2000/svg" width="102" height="27" viewBox="0 0 105.75 28" role="img" aria-label="PYTORCH"><title>PYTORCH</title><g shape-rendering="crispEdges"><rect width="105.75" height="28" fill="#c84427"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPlB5VG9yY2g8L3RpdGxlPjxwYXRoIGQ9Ik0xMi4wMDUgMEw0Ljk1MiA3LjA1M2E5Ljg2NSA5Ljg2NSAwIDAwMCAxNC4wMjIgOS44NjYgOS44NjYgMCAwMDE0LjAyMiAwYzMuOTg0LTMuOSAzLjk4Ni0xMC4yMDUuMDg1LTE0LjAyM2wtMS43NDQgMS43NDNjMi45MDQgMi45MDUgMi45MDQgNy42MzQgMCAxMC41MzhzLTcuNjM0IDIuOTA0LTEwLjUzOCAwLTIuOTA0LTcuNjM0IDAtMTAuNTM4bDQuNjQ3LTQuNjQ2LjU4Mi0uNjY1em0zLjU2OCAzLjg5OWExLjMyNyAxLjMyNyAwIDAwLTEuMzI3IDEuMzI3IDEuMzI3IDEuMzI3IDAgMDAxLjMyNyAxLjMyOEExLjMyNyAxLjMyNyAwIDAwMTYuOSA1LjIyNiAxLjMyNyAxLjMyNyAwIDAwMTUuNTczIDMuOXoiLz48L3N2Zz4="/><text transform="scale(.1)" x="628.75" y="175" textLength="617.5" font-weight="bold">PYTORCH</text></g></svg>
+<svg x="106" y="0" xmlns="http://www.w3.org/2000/svg" width="48" height="27" viewBox="0 0 49.75 28" role="img" aria-label="LLM"><title>LLM</title><g shape-rendering="crispEdges"><rect width="49.75" height="28" fill="#8928e8"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><text transform="scale(.1)" x="248.75" y="175" textLength="257.5" font-weight="bold">LLM</text></g></svg>
+<svg x="158" y="0" xmlns="http://www.w3.org/2000/svg" width="112" height="27" viewBox="0 0 116.25 28" role="img" aria-label="AI AGENTS"><title>AI AGENTS</title><g shape-rendering="crispEdges"><rect width="116.25" height="28" fill="#54259f"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><g transform="translate(7.5 5.5) scale(.70833)" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</g><text transform="scale(.1)" x="681.25" y="175" textLength="722.5" font-weight="bold">AI AGENTS</text></g></svg>
+<svg x="274" y="0" xmlns="http://www.w3.org/2000/svg" width="171" height="27" viewBox="0 0 177.75 28" role="img" aria-label="KNOWLEDGE GRAPH"><title>KNOWLEDGE GRAPH</title><g shape-rendering="crispEdges"><rect width="177.75" height="28" fill="#3474da"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><g transform="translate(7.5 5.5) scale(.70833)" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m10.586 5.414-5.172 5.172" />
+  <path d="m18.586 13.414-5.172 5.172" />
+  <path d="M6 12h12" />
+  <circle cx="12" cy="20" r="2" />
+  <circle cx="12" cy="4" r="2" />
+  <circle cx="20" cy="12" r="2" />
+  <circle cx="4" cy="12" r="2" />
+</g><text transform="scale(.1)" x="988.75" y="175" textLength="1337.5" font-weight="bold">KNOWLEDGE GRAPH</text></g></svg>
+<svg x="449" y="0" xmlns="http://www.w3.org/2000/svg" width="68" height="27" viewBox="0 0 70.75 28" role="img" aria-label="RAG"><title>RAG</title><g shape-rendering="crispEdges"><rect width="70.75" height="28" fill="#d86600"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><g transform="translate(7.5 5.5) scale(.70833)" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <circle cx="11.5" cy="14.5" r="2.5" />
+  <path d="M13.3 16.3 15 18" />
+</g><text transform="scale(.1)" x="453.75" y="175" textLength="267.5" font-weight="bold">RAG</text></g></svg>
+<svg x="521" y="0" xmlns="http://www.w3.org/2000/svg" width="48" height="27" viewBox="0 0 49.75 28" role="img" aria-label="NLP"><title>NLP</title><g shape-rendering="crispEdges"><rect width="49.75" height="28" fill="#7737c5"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><text transform="scale(.1)" x="248.75" y="175" textLength="257.5" font-weight="bold">NLP</text></g></svg>
+<svg x="573" y="0" xmlns="http://www.w3.org/2000/svg" width="169" height="27" viewBox="0 0 174.75 28" role="img" aria-label="WEB DEVELOPMENT"><title>WEB DEVELOPMENT</title><g shape-rendering="crispEdges"><rect width="174.75" height="28" fill="#cd4674"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjUiIHJ5PSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTQgNnE4IDQgMTYgME00IDE4cTgtNCAxNiAwIi8+PC9zdmc+"/><text transform="scale(.1)" x="973.75" y="175" textLength="1307.5" font-weight="bold">WEB DEVELOPMENT</text></g></svg>
+</svg>

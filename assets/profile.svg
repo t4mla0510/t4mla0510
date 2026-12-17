@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="226" viewBox="0 0 1080 226">
+<title>Tri Tam La — AI Engineer</title>
+<defs>
+<linearGradient id="paper"><stop stop-color="#f3f8ff"/><stop offset="1" stop-color="#e3f0fc"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#b4d1eb"/></pattern>
+<g id="point"><circle r="7" fill="white" stroke="#5a8fca" stroke-width="2"/></g>
+<g id="hub"><circle r="18" fill="#dbeafc" stroke="#8db7eb"/><circle r="10" fill="#195fc6" stroke="white" stroke-width="3"/></g>
+</defs>
+<rect width="1080" height="226" rx="16" fill="url(#paper)"/>
+<rect x="548" width="520" height="226" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="49" y="101" font-size="68" font-weight="700" fill="#102c4d" letter-spacing="-2">Tri Tam La</text>
+<text x="53" y="155" font-size="26" fill="#195fb9" font-weight="600">AI Engineer</text>
+<text x="53" y="188" font-size="18" fill="#425f80">Retrieval · AI agents · Vietnamese NLP</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M552,102L601,51" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M552,102L625,134" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M552,102L577,170" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M601,51L625,134" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M601,51L674,75" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M601,51L664,30" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M625,134L577,170" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M625,134L674,75" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M625,134L695,182" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M625,134L725,149" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M577,170L695,182" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M674,75L740,30" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M674,75L772,115" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M674,75L725,149" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M674,75L664,30" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M695,182L725,149" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M695,182L815,183" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M740,30L772,115" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M740,30L815,77" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M740,30L664,30" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M772,115L815,183" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M772,115L725,149" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M772,115L815,77" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M772,115L861,59" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M772,115L923,117" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M815,183L923,117" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M815,183L906,186" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M815,183L725,149" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M861,59L923,117" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M861,59L951,35" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M861,59L815,77" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M923,117L906,186" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M923,117L951,35" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M923,117L1017,78" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M923,117L966,137" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M906,186L1002,163" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M906,186L966,137" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M951,35L1017,78" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M1017,78L1002,163" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M1017,78L966,137" stroke="#91b5dc" stroke-width="1.5"/>
+<path d="M1002,163L966,137" stroke="#91b5dc" stroke-width="1.5"/><path d="M625 134L674 75 772 115 861 59 923 117 815 183 772 115" stroke="#3679ce" stroke-width="2.6" fill="none"/><circle cx="552" cy="102" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<use href="#point" x="601" y="51"/>
+<use href="#hub" x="625" y="134"/>
+<use href="#point" x="577" y="170"/>
+<use href="#hub" x="674" y="75"/>
+<use href="#point" x="695" y="182"/>
+<circle cx="740" cy="30" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<use href="#hub" x="772" y="115"/>
+<use href="#point" x="815" y="183"/>
+<use href="#hub" x="861" y="59"/>
+<use href="#hub" x="923" y="117"/>
+<use href="#point" x="906" y="186"/>
+<use href="#point" x="951" y="35"/>
+<use href="#point" x="1017" y="78"/>
+<circle cx="1002" cy="163" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<circle cx="725" cy="149" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<circle cx="815" cy="77" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<circle cx="664" cy="30" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/>
+<circle cx="966" cy="137" r="5" fill="#679cd2" stroke="white" stroke-width="1.6"/></g></svg>
