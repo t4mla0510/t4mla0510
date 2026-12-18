@@ -15,36 +15,36 @@ I aim to become a full-stack engineer who builds AI-powered products that solve 
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/agora-sre">Agora</a></h3>
       <p>AI agents simulate stakeholder meetings to uncover conflicting needs and document decisions.</p>
-      <p><img src="assets/tags/ai-agents.svg" alt="AI agents"> <img src="assets/tags/llms.svg" alt="LLMs"> <img src="assets/tags/oasis.svg" alt="OASIS"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/ai-agents.svg"><img src="assets/tags/ai-agents.svg" alt="AI agents"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/llms.svg"><img src="assets/tags/llms.svg" alt="LLMs"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/oasis.svg"><img src="assets/tags/oasis.svg" alt="OASIS"></picture></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/NeoGRAG">NeoGRAG</a></h3>
       <p>Answers questions about university policies and cites the exact version of each regulation it uses.</p>
-      <p><img src="assets/tags/graphrag.svg" alt="GraphRAG"> <img src="assets/tags/knowledge-graphs.svg" alt="Knowledge graphs"> <img src="assets/tags/qa.svg" alt="QA"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/graphrag.svg"><img src="assets/tags/graphrag.svg" alt="GraphRAG"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/knowledge-graphs.svg"><img src="assets/tags/knowledge-graphs.svg" alt="Knowledge graphs"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/qa.svg"><img src="assets/tags/qa.svg" alt="QA"></picture></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/CatRAG">CatRAG</a></h3>
       <p>REBot identifies what students are asking and combines semantic search with graph reasoning.</p>
-      <p><img src="assets/tags/rag.svg" alt="RAG"> <img src="assets/tags/nlp.svg" alt="NLP"> <img src="assets/tags/intent-classification.svg" alt="Intent classification"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/rag.svg"><img src="assets/tags/rag.svg" alt="RAG"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/nlp.svg"><img src="assets/tags/nlp.svg" alt="NLP"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/intent-classification.svg"><img src="assets/tags/intent-classification.svg" alt="Intent classification"></picture></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/NedaKAN">NEDA-KAN</a></h3>
       <p>Uses named entities to identify student intent in short Vietnamese academic queries.</p>
-      <p><img src="assets/tags/vietnamese-nlp.svg" alt="Vietnamese NLP"> <img src="assets/tags/kan.svg" alt="KAN"> <img src="assets/tags/deep-learning.svg" alt="Deep learning"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/vietnamese-nlp.svg"><img src="assets/tags/vietnamese-nlp.svg" alt="Vietnamese NLP"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/kan.svg"><img src="assets/tags/kan.svg" alt="KAN"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/deep-learning.svg"><img src="assets/tags/deep-learning.svg" alt="Deep learning"></picture></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/ChatPDF">ChatPDF</a></h3>
       <p>Retrieves relevant passages from PDFs to answer questions and summarize documents.</p>
-      <p><img src="assets/tags/rag.svg" alt="RAG"> <img src="assets/tags/faiss.svg" alt="FAISS"> <img src="assets/tags/vector-search.svg" alt="Vector search"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/rag.svg"><img src="assets/tags/rag.svg" alt="RAG"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/faiss.svg"><img src="assets/tags/faiss.svg" alt="FAISS"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/vector-search.svg"><img src="assets/tags/vector-search.svg" alt="Vector search"></picture></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/t4mla0510/ai-lecscheduler">LecScheduler</a></h3>
       <p>Builds timetables that fit lecturer availability, room capacity and course constraints.</p>
-      <p><img src="assets/tags/genetic-algorithms.svg" alt="Genetic algorithms"> <img src="assets/tags/optimization.svg" alt="Optimization"></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/genetic-algorithms.svg"><img src="assets/tags/genetic-algorithms.svg" alt="Genetic algorithms"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tags/dark/optimization.svg"><img src="assets/tags/optimization.svg" alt="Optimization"></picture></p>
     </td>
   </tr>
 </table>
